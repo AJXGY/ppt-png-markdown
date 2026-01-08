@@ -1,0 +1,3 @@
+python-pptx
+pdf2image
+comtypes; sys_platform == "win32"

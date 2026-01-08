@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+.venv/
+build/
+dist/
+tmp_demo/
+*.spec
